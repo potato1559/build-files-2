@@ -1,0 +1,9 @@
+BuilderHub_
+Join https://discord.gg/mAmR6kz3QH to use this file
+BH2
+
+[BlocksNeeded]
+BlocksNeeded={"Total":5999439,"Count":2,"Blocks":{"Switch":1,"BalloonBlock":5999438}}
+
+[Build]
+Build={"v":2,"b":{"Switch":[{"i":1,"p":"148,-12.6595,12","r":"0,-90,0"}],"BalloonBlock":[{"i":2,"p":"-0.5,311.6,-0.5","r":"0,-90,0","sz":"249,649,297"}]}}

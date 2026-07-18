@@ -1,0 +1,9 @@
+BuilderHub_
+Join https://discord.gg/mAmR6kz3QH to use this file
+BH2
+
+[BlocksNeeded]
+BlocksNeeded={"Total":12,"Count":9,"Blocks":{"TitaniumBlock":4,"Hinge":3,"Spring":4,"Sign":1}}
+
+[Build]
+Build={"v":2,"b":{"TitaniumBlock":[{"i":1,"p":"-7,9.1,-143","r":"0,0,0","sz":"2,8,2","ss":true,"cc":false,"a":true,"tr":1}],"Hinge":[{"i":2,"p":"-7,12.1,-141.5","r":"0,-0.0014,0.5564","ss":true,"cc":false,"a":true,"tr":1},{"i":3,"p":"-2.0045,12.1395,-141.5006","r":"179.9998,0.0004,-180","ss":true,"cc":false,"a":true,"tr":1},{"i":4,"p":"-12.0067,12.0549,-141.5006","r":"-179.9998,0.0002,-180","ss":true,"cc":false,"a":true,"tr":1}],"Spring":[{"i":5,"p":"-7,12.1,-139.9999","r":"0,-0.0014,-89.4436","ss":true,"cc":false,"a":true,"tr":1,"sp":"-12.0067,12.0562,-140.0004","sr":"0.0004,-0.0004,-89.5236","c":{"sp":[6,13,1,1000,100]}},{"i":6,"p":"-7,12.1,-140","r":"-180,0.0014,-90.5564","ss":true,"cc":false,"a":true,"tr":1,"sp":"-2.0046,12.1381,-140.0007","sr":"-179.9998,0.001,-90.4763","c":{"sp":[4,9,1,1000,100]}},{"i":7,"p":"-2,5.6,-143","r":"0,0,0","ss":true,"cc":true,"a":true,"tr":0,"sp":"-2.0045,12.1395,-143.0006","sr":"-0.0002,-0.0004,0","c":{"sp":[5.5,12,1,1000,100]}},{"i":8,"p":"-12,5.6,-143","r":"0,0,0","ss":true,"cc":true,"a":true,"tr":0,"sp":"-12.0067,12.0549,-143.0006","sr":"0.0002,-0.0002,0","c":{"sp":[5.5,12,1,1000,100]}}],"Sign":[{"i":9,"p":"8,6.9,-142","r":"0,0,0","ss":true,"cc":true,"a":true,"tr":0,"tx":"place a block on each spring make sure the placed block in unanchored"}]}}

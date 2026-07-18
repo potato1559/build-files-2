@@ -1,0 +1,9 @@
+BuilderHub_
+Join https://discord.gg/mAmR6kz3QH to use this file
+BH2
+
+[BlocksNeeded]
+BlocksNeeded={"Total":76,"Count":6,"Blocks":{"TitaniumBlock":74,"Portal":2}}
+
+[Build]
+Build={"v":2,"b":{"TitaniumBlock":[{"i":1,"p":"-37,10.1,-21","r":"0,0,0","sz":"12,2,12"},{"i":2,"p":"-37,13.1,-21","r":"0,0,0"},{"i":3,"p":"-37,4999999721059844884160053248,-21","r":"0,0,0","sz":"12,2,12"},{"i":4,"p":"-37,4999999721059844884160053248,-21","r":"0,0,0"}],"Portal":[{"i":5,"p":"-37,17.7,-16","r":"0,0,0","cc":false,"tr":1},{"i":6,"p":"-37,4999999721059844884160053248,-16","r":"0,0,0","cc":false,"tr":1}]}}

@@ -1,0 +1,9 @@
+BuilderHub_
+Join https://discord.gg/mAmR6kz3QH to use this file
+BH2
+
+[BlocksNeeded]
+BlocksNeeded={"Total":1,"Count":1,"Blocks":{"JetPack":1}}
+
+[Build]
+Build={"v":2,"b":{"JetPack":[{"i":1,"p":"-125.9141,467.1915,130.5104","r":"-177.0067,-39.8161,-169.9875","cc":false,"a":false,"tr":1}]}}

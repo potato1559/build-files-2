@@ -1,0 +1,9 @@
+BuilderHub_
+Join https://discord.gg/mAmR6kz3QH to use this file
+BH2
+
+[BlocksNeeded]
+BlocksNeeded={"Total":168,"Count":3,"Blocks":{"WoodBlock":70,"PlasticBlock":98}}
+
+[Build]
+Build={"v":2,"b":{"WoodBlock":[{"i":1,"p":"-16,7.6,-109.5","r":"0,0,0","sz":"8,5,7","ss":true,"cc":true,"a":true,"tr":0},{"i":2,"p":"-28,7.6,-109.5","r":"0,0,0","sz":"8,5,7","ss":true,"cc":true,"a":true,"tr":0}],"PlasticBlock":[{"i":3,"p":"-22,23.1,-110","r":"0,0,0","sz":"6,26,5","ss":true,"cc":true,"a":true,"tr":0}]}}

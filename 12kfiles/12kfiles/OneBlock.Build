@@ -1,0 +1,9 @@
+BuilderHub_
+Join https://discord.gg/kKMmH3fyd3 to use this file
+BH2
+
+[BlocksNeeded]
+BlocksNeeded={"Total":1,"Count":1,"Blocks":{"WoodBlock":1}}
+
+[Build]
+Build={"t":"black","b":{"WoodBlock":[{"a":true,"p":"-3,6.1,-134","r":"0,0,0","ex":false,"i":1,"sz":"2,2,2","cc":true,"ss":true,"nv":{"Health":1}}]},"v":3}

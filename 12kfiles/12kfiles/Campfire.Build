@@ -1,0 +1,9 @@
+BuilderHub_
+Join https://discord.gg/mAmR6kz3QH to use this file
+BH2
+
+[BlocksNeeded]
+BlocksNeeded={"Total":1,"Count":1,"Blocks":{"\"0.356863,0.364706,0.411765\",\"Anchored\"":1}}
+
+[Build]
+Build={"v":2,"b":{"\"0.356863,0.364706,0.411765\",\"Anchored\"":[{"i":1,"p":"0,0,0","r":"0,0,0","cl":"0,0,0"}]}}

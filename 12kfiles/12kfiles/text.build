@@ -1,0 +1,25 @@
+{
+  "PlasticBlock": [
+    { "Rotation": "0,0,0", "Position": "94.5,20.0,128.0", "Color": "0.15,0.15,0.15", "Anchored": true, "Size": "20.0,4.0,6.0" },
+    { "Rotation": "0,0,0", "Position": "109.5,22.0,128.0", "Color": "0.15,0.15,0.15", "Anchored": true, "Size": "15.0,2.0,2.0" },
+    { "Rotation": "0,15,0", "Position": "88.5,21.0,129.5", "Color": "0.1,0.1,0.1", "Anchored": true, "Size": "4.0,2.0,0.5" },
+    { "Rotation": "0,-15,0", "Position": "88.5,21.0,126.5", "Color": "0.1,0.1,0.1", "Anchored": true, "Size": "4.0,2.0,0.5" },
+    { "Rotation": "90,0,0", "Position": "94.5,25.5,128.0", "Color": "0.2,0.2,0.2", "Anchored": true, "Size": "0.2,18.0,1.5" }
+  ],
+  "GoldBlock": [
+    { "Rotation": "163.57,-77.60,-66.93", "Position": "91.13,22.15,129.89", "Color": "0.05,0.05,0.06", "Anchored": true, "CanCollide": false, "Size": "0.5,0.1,1.05" },
+    { "Rotation": "90.03,-45.00,-89.97", "Position": "91.83,23.55,128.0", "Color": "0.05,0.05,0.06", "Anchored": true, "CanCollide": false, "Size": "3.6,0.1,4.7" }
+  ],
+  "GlassBlock": [
+    { "Rotation": "15.0,0,0", "Position": "99.5,23.5,128.0", "Color": "0.1,0.1,0.2", "Transparency": 0.5, "Anchored": true, "Size": "8.0,3.0,5.0" }
+  ],
+  "PilotSeat": [
+    { "Rotation": "0,90,0", "Position": "97.9013,21.4663,127.7177", "Anchored": true, "Color": "0.24,0.24,0.26" }
+  ],
+  "Motor": [
+    { "Rotation": "90,0,0", "Position": "94.5,24.5,128.0", "Anchored": true, "CanCollide": false }
+  ],
+  "Piston": [
+    { "Rotation": "-90,0,0", "Position": "94.5,18.0,128.0", "Anchored": true, "CanCollide": false }
+  ]
+}

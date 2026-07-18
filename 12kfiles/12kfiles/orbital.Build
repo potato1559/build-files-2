@@ -1,0 +1,9 @@
+BuilderHub_
+Join https://discord.gg/mAmR6kz3QH to use this file
+BH2
+
+[BlocksNeeded]
+BlocksNeeded={"Total":1,"Count":1,"Blocks":{"VA":1}}
+
+[Build]
+Build={"v":2,"b":{"VA":[{"i":1,"p":"0,0,0","r":"0,0,0","cl":"0,0,0"}]}}

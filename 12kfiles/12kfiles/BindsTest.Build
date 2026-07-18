@@ -1,0 +1,9 @@
+BuilderHub_
+Join https://discord.gg/mAmR6kz3QH to use this file
+BH2
+
+[BlocksNeeded]
+BlocksNeeded={"Total":2,"Count":2,"Blocks":{"Switch":1,"LightBulb":1}}
+
+[Build]
+Build={"t":"white","b":{"Switch":[{"a":true,"p":"3.5,5.3405,-147.5","r":"0,0,0","i":1,"ex":false,"cc":true,"bv":{"NoWelds":false},"bd":[[2,"BindFire",-1]],"ss":true,"nv":{"Health":2,"ControllerId":0}}],"LightBulb":[{"a":true,"p":"3.5,5.15,-140.5","r":"-180,0,-90","sv":{"ActionName":"Activate"},"i":2,"ex":false,"cc":true,"bd":[[1,"BindFire",-1]],"ss":true,"nv":{"BindFire":-1,"Health":1,"DefaultInputKeyCode":102}}]},"v":3}
